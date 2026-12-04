@@ -1,6 +1,6 @@
 # hey, soy Ooze 👋
 
-Paso gran parte de mi tiempo libre experimentando con dotfiles y NixOS. Básicamente, trato mi sistema como una mascota que necesita cuidados y mantenimiento todos los días.
+Paso gran parte de mi tiempo libre experimentando con dotfiles y NixOS. Básicamente, trato mi rata de laboratorio.
 
 - Ajustando constantemente mi *rice* hasta conseguir el aspecto que tengo en mente (aunque nunca parece estar del todo terminado).
 
