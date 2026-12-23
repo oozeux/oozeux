@@ -6,7 +6,7 @@ Paso gran parte de mi tiempo libre experimentando con dotfiles y NixOS. Básicam
 
 ## qué encontrarás por aquí
 
-### [Nix-Home](https://github.com/oozeux/nix-home)
+### [OozeNix](https://github.com/oozeux/oozenix)
 
 Mi configuración completa de NixOS, organizada de forma modular y basada en flakes. Incluye prácticamente todo lo relacionado con el sistema: audio, red, NVIDIA, usuarios, gaming, terminal y mucho más.
 
