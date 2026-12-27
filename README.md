@@ -1,31 +1,52 @@
-# hey, soy Ooze 👋
+<div align="center">
 
-Paso gran parte de mi tiempo libre experimentando con dotfiles y NixOS. Básicamente, trato mi rata de laboratorio.
+# Hola, soy Ooze 👋
 
-- Ajustando constantemente mi *rice* hasta conseguir el aspecto que tengo en mente (aunque nunca parece estar del todo terminado).
+### NixOS, dotfiles y un rice que nunca termina
+
+<img src="assets/terminal.svg" alt="Terminal: Ooze experimenta con dotfiles y NixOS" width="100%">
+
+</div>
+
+Paso gran parte de mi tiempo libre experimentando con dotfiles y NixOS. Básicamente, trato mi PC como rata de laboratorio, ajustando mi configuración hasta conseguir el aspecto que tengo en mente (aunque nunca parece estar del todo terminado).
+
+---
 
 ## qué encontrarás por aquí
 
 ### [OozeNix](https://github.com/oozeux/oozenix)
 
-Mi configuración completa de NixOS, organizada de forma modular y basada en flakes. Incluye prácticamente todo lo relacionado con el sistema: audio, red, NVIDIA, usuarios, gaming, terminal y mucho más.
-
-Cada componente tiene su propio módulo, para que mi yo del futuro no tenga que descifrar todo de nuevo cuando vuelva a revisar el proyecto dentro de tres meses.
+Mi configuración completa de NixOS, modular y basada en flakes: audio, red, NVIDIA, usuarios, gaming, terminal y mucho más. Cada componente tiene su propio módulo, para que mi yo del futuro no tenga que descifrar todo de nuevo dentro de tres meses.
 
 ### [OozeDots](https://github.com/oozeux/oozedots)
 
-Mi colección de dotfiles de usuario, que complementa la configuración de NixOS. Incluye Hyprland, Waybar, Rofi, Kitty, Starship y un entorno de escritorio personalizado basado en QuickShell llamado **OozeShell**.
+Mis dotfiles de usuario, que complementan la configuración de NixOS: Hyprland, Waybar, Rofi, Kitty, Starship y **OozeShell**, un entorno de escritorio propio hecho con QuickShell. Todo va con enlaces simbólicos, y Matugen genera la paleta a partir del wallpaper.
 
-Todo está organizado mediante enlaces simbólicos y Matugen se encarga de generar una paleta de colores dinámica a partir del wallpaper. Porque, obviamente, me gusta que todo combine.
+### [OozeLogin](https://github.com/oozeux/oozelogin)
 
-## Mis favoritos
+Mi pantalla de inicio de sesión para greetd, hecha con Quickshell.
 
-`NixOS` · `Hyprland` · `Wayland` · `Waybar` · `Rofi` · `Foot` · `Zsh + Starship` · `Matugen` · `QuickShell`
+### [OozeWalls](https://github.com/oozeux/oozewalls)
 
-## antes de empezar
-
-Todos estos proyectos están pensados para mi propio equipo. Si decides clonar alguno de los repositorios, probablemente tendrás que adaptar algunos detalles, como revisar compatibilidad con tu hardware, el nombre de usuario y las rutas, para que todo funcione correctamente en tu sistema.
+Mi app para gestionar fondos de pantalla.
 
 ---
 
+## mis favoritos
+
+<div align="center">
+
+`NixOS` · `Hyprland` · `Wayland` · `Waybar` · `Rofi` · `Foot` · `Zsh + Starship` · `Matugen` · `QuickShell`
+
+</div>
+
+## antes de empezar
+
+> [!NOTE]
+> Estos proyectos están pensados para mi propio equipo. Si clonas alguno, probablemente tendrás que revisar la compatibilidad con tu hardware, el nombre de usuario y las rutas.
+
+---
+
+<div align="center">
 <sub>Si algo parece estar roto, probablemente estaba experimentando a las 3 de la madrugada.</sub>
+</div>
